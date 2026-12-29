@@ -1,4 +1,4 @@
-# FixCore Spike: Hardware-Schnittstellen-Überwachung
+# FixCore Hardware-Schnittstellen-Überwachung:
 
 Dieser Spike baut die Grundlage für einen neuen Aufgabenbereich in FixCore:
 **Schnittstellen** — USB-Sticks, Thunderbolt-Kabel, SD-Karten, Bluetooth,
