@@ -27,9 +27,29 @@ Vollständiges Konzept:
 - `tests/FixCore.HardwarePorts.Tests` — Tests gegen Mock-Events.
 
 ## Was NICHT hier drin ist
-- UI (kommt im Haupt-Repo `FixCore-Development`).
+- UI (kommt im Haupt-Repo `FixCore-Development` — Stand v0.14, Tag `v0.2-ui-demo`).
 - Datenbank-Migration (kommt im Haupt-Repo).
 - Zentrale Flotten-Verwaltung (eigenes späteres Projekt).
+
+## v0.2-ui-demo — Was seit v0.1 dazugekommen ist
+- **UI-Seite „Schnittstellen"** im Haupt-Repo unter SUPPORT:
+  Ampel mit Alltagssatz, KPI-Reihe, Clients-Tabelle mit Trust-Badge
+  und Rolle-Vorschlag, Timeline, Richtlinien-Panel.
+- **DemoPortMonitor** — 8 plausible Geräte + 24h-Ereignis-Historie,
+  damit Screenshots und Demos sofort echt wirken.
+- **Policy-Durchsetzung light**: Preset-Klick schreibt die Richtlinie
+  in `fixcore.settings.json`. Noch keine Registry/GroupPolicy-Änderung.
+
+### Alltagsbeispiel: Behandlungszimmer-PC
+> Zahnarzt Hendrik stellt den Behandlungszimmer-PC auf **Komplett gesperrt**.
+> Ab sofort funktioniert nur noch die Praxis-Tastatur und -Maus. Steckt
+> ein Mitarbeiter versehentlich einen USB-Stick an, taucht der Versuch
+> rot in der Timeline auf — wird aber nicht gelesen oder beschrieben.
+> Umschalten auf **Vollzugriff** dauert einen Klick — und alles ist
+> protokolliert.
+
+## Screenshots
+_Platzhalter — Screenshots folgen mit dem nächsten Pre-Release._
 
 ## Grenzen
 - Keine Dateiinhalte, nur Metadaten.
